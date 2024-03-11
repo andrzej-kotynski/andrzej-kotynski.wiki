@@ -9,4 +9,4 @@ SAST and DAST Differences:
 |higher number of false negatives |lower number of false negatives|
 
 
-It's important to note that both SAST and DAST compliment each other, it's best utilize both approaches.
+*It's important to note that both SAST and DAST compliment each other, it's best utilize both approaches.*

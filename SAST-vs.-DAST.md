@@ -7,6 +7,7 @@ SAST and DAST Differences:
 |does not analyse and does not require access to the source code |scans actual source code|
 |lower number of false positives |bigger number of false positives|
 |higher number of false negatives |lower number of false negatives|
+|covers front-end, configuration and an environment |front-end, configuration and environment aren't in the scope of SAST|
 
 
 *It's important to note that both SAST and DAST compliment each other, it's best utilize both approaches.*

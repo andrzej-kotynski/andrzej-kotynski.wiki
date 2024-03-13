@@ -2,7 +2,7 @@
 
 [](https://github.com/iMentorTemplate/SIEM#siem)
 
-# Project Objective
+## Project Objective
 
 [](https://github.com/iMentorTemplate/SIEM#project-objective)
 
@@ -10,13 +10,13 @@
 
 Building a Comprehensive SIEM Solution. My goals are to centralize log collection, correlation, and analysis, enabling proactive threat detection, incident response, and improved overall cybersecurity posture. The project aims to provide real-time visibility into security events and enhance incident response capabilities.
 
-# Tools
+## Tools
 
 [](https://github.com/iMentorTemplate/SIEM#tools)
 
 -List of tools used within the project- e.g. Azure
 
-# Skills Gained
+## Skills Gained
 
 [](https://github.com/iMentorTemplate/SIEM#skills-gained)
 
@@ -24,7 +24,7 @@ Building a Comprehensive SIEM Solution. My goals are to centralize log collectio
 
 Security Architecture - Developed a holistic security architecture that considered the entire system, addressing weaknesses and ensuring a cohesive security strategy.
 
-# Outcomes
+## Outcomes
 
 [](https://github.com/iMentorTemplate/SIEM#outcomes)
 

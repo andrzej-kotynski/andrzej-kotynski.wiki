@@ -1,5 +1,5 @@
-SAST and DAST Differences:
--
+## SAST and DAST Differences:
+
 | DAST | SAST         |
 |-----------------------------------------------|----------------------------|
 |performed after application deployment | performed before application deployment|
